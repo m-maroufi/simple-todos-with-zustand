@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📝 پروژه Todo با Next.js 15 و Zustand
 
-## Getting Started
+این یک پروژه‌ی ساده‌ی Todo است که با استفاده از **Next.js 15** ساخته شده و مدیریت وضعیت آن توسط **Zustand** انجام می‌شود.
+هدف این پروژه یادگیری و پیاده‌سازی یک اپلیکیشن Todo سبک و سریع با ساختار مدرن است.
 
-First, run the development server:
+---
+
+## 🚀 ویژگی‌ها
+
+* ✅ افزودن Todo جدید
+* 🗑️ حذف Todo
+* ✏️ ویرایش Todo
+* 💾 ذخیره‌سازی داده‌ها در **localStorage** (حتی بعد از رفرش باقی می‌ماند)
+* ⚡ مدیریت State سبک و بهینه با Zustand
+* 🧭 ساختار پروژه ساده و قابل گسترش
+
+---
+
+## 🧰 تکنولوژی‌های استفاده‌شده
+
+* [Next.js 15](https://nextjs.org/)
+* [Zustand](https://docs.pmnd.rs/zustand/getting-started/introduction)
+* JavaScript / TypeScript
+* LocalStorage
+
+---
+
+## 📦 نصب و راه‌اندازی
+
+ابتدا پکیج‌ها را نصب کنید:
+
+```bash
+npm install
+```
+
+سپس پروژه را در حالت توسعه اجرا کنید:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+و از طریق آدرس زیر وارد اپلیکیشن شوید:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🧭 ساختار کلی پروژه
 
-To learn more about Next.js, take a look at the following resources:
+```
+📂 project-root
+ ├─ 📂 app              # صفحات اصلی پروژه
+ ├─ 📂 components       # کامپوننت‌های UI مثل TodoStatus, AddTodoForm
+ ├─ 📂 lib              # لایبرری های استفاده شده
+     ├─ todo-store.ts   # استور Zustand
+ ├─ 📂 types            # تایپ‌ها (ITodo)
+ ├─ package.json
+ ├─ README.md
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🧠 نکته فنی
 
-## Deploy on Vercel
+* داده‌ها پس از هر تغییر به صورت خودکار در LocalStorage ذخیره می‌شوند.
+* هنگام رفرش صفحه داده‌ها باقی می‌مانند.
+* کامپوننت‌ها فقط در سمت کلاینت رندر می‌شوند تا از بروز خطای Hydration جلوگیری شود.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📜 لایسنس
+
+این پروژه آزاد است و می‌توانید برای یادگیری یا توسعه شخصی از آن استفاده کنید.
+
+---
+
+## ✨ ساخته شده با عشق توسط مهتی 🌈
